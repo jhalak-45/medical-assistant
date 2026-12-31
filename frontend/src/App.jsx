@@ -23,7 +23,7 @@ import "./App.css";
 // CONFIGURATION
 // ==========================================
 
-const API_URL = "https://medical-assistant1.vercel.app//api/chat";
+const API_URL = "https://medical-assistant1.vercel.app/api/chat";
 const MOBILE_BREAKPOINT = 767;
 
 const suggestions = [
